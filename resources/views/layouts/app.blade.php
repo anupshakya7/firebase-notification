@@ -350,13 +350,13 @@
         <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-messaging-compat.js"></script>
         <script>
             const firebaseConfig = {
-                apiKey: "AIzaSyBH1cZN6WePn1LzJ01RwXrKbVOsLdOJ1Cw",
-                authDomain: "ward-1-lmc.firebaseapp.com",
-                projectId: "ward-1-lmc",
-                storageBucket: "ward-1-lmc.firebasestorage.app",
-                messagingSenderId: "217117402316",
-                appId: "1:217117402316:web:d0c8e08fb832039901ce69",
-                measurementId: "G-GYBSETR8T2"
+                apiKey: "{{ env('FB_API_KEY') }}",
+                authDomain: "{{ env('FB_AUTH_DOMAIN') }}",
+                projectId: "{{ env('FB_PROJECT_ID') }}",
+                storageBucket: "{{ env('FB_STORAGE_BUCKET') }}",
+                messagingSenderId: "{{ env('FB_MESSAGE_SENDER_ID') }}",
+                appId: "{{ env('FB_APP_ID') }}",
+                measurementId: "{{ env('FB_MEASUREMENT_ID') }}"
             };
 
             firebase.initializeApp(firebaseConfig);
